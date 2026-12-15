@@ -8126,6 +8126,12 @@ importers:
         specifier: ^3.1.1
         version: 3.1.1
 
+  components/internetdata:
+    dependencies:
+      '@pipedream/platform':
+        specifier: ^3.1.1
+        version: 3.3.1
+
   components/interseller:
     dependencies:
       '@pipedream/platform':
